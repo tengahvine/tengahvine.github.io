@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇mogu3官网入口 - 轻社交创作社区与灵感内容平台</title>
+<meta name="description" content="蘑菇mogu3官网入口是面向年轻创作者的轻社交内容社区，汇集图文灵感、兴趣圈子与创作工具，官方入口与使用指南一站直达。">
+<meta name="keywords" content="蘑菇mogu3官网入口,蘑菇mogu3,轻社交创作社区,兴趣圈子,内容创作平台">
+<meta name="robots" content="index,follow">
+<meta name="author" content="蘑菇mogu3">
+<meta property="og:title" content="蘑菇mogu3官网入口 - 轻社交创作社区与灵感内容平台">
+<meta property="og:description" content="蘑菇mogu3官网入口：图文灵感、兴趣圈子与创作工具，年轻创作者的轻社交内容社区。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3f6b5e;
+  --brand-deep:#274a40;
+  --brand-soft:#e3efe9;
+  --accent:#d98a4e;
+  --accent-soft:#fbeade;
+  --ink:#1f2a28;
+  --ink-2:#43534f;
+  --ink-3:#6c7d78;
+  --line:#dbe4e0;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,40,.08);
+  --shadow-sm:0 4px 14px rgba(31,42,40,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;letter-spacing:.5px}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);flex-shrink:0}
+.logo-dot{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#7fb6a1,var(--brand) 62%,var(--brand-deep));box-shadow:inset -3px -3px 0 rgba(0,0,0,.08)}
+.logo small{font-weight:500;font-size:.7rem;color:var(--ink-3);letter-spacing:1px;display:block;line-height:1}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;align-items:center}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff!important;padding:.5rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-sm);transition:transform .2s,background .2s;white-space:nowrap;
+}
+.header-cta:hover,.header-cta:focus-visible{background:#c4773c;transform:translateY(-1px);color:#fff!important}
+.menu-toggle{
+  display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .25s,opacity .25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(127,182,161,.35),transparent 70%),
+    radial-gradient(600px 340px at -10% 110%,rgba(217,138,78,.18),transparent 70%),
+    linear-gradient(160deg,#eef6f2,#f7faf8 60%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);
+  border:1px solid var(--line);padding:.3rem .8rem;border-radius:999px;
+  font-size:.8rem;color:var(--brand-deep);font-weight:600;margin-bottom:1rem;box-shadow:var(--shadow-sm);
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.85rem,4.4vw,3.1rem);color:var(--brand-deep);letter-spacing:1px}
+.hero-sub{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);margin-top:1rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-float{
+  position:absolute;bottom:-18px;left:-14px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.55rem;max-width:82%;
+}
+.hero-float strong{color:var(--brand-deep)}
+.hero-float .pulse{width:9px;height:9px;border-radius:50%;background:#4caf7d;box-shadow:0 0 0 0 rgba(76,175,125,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(76,175,125,0)}100%{box-shadow:0 0 0 0 rgba(76,175,125,0)}}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep)}
+.sec-head p{margin-top:.7rem;color:var(--ink-2);font-size:.98rem}
+
+/* ---------- what is ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature-list li{display:flex;gap:.75rem;padding:.55rem 0;color:var(--ink-2);font-size:.96rem}
+.feature-list li::before{
+  content:"✓";flex-shrink:0;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-top:.28rem;
+}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd6cc}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;background:var(--brand-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:1rem;
+}
+.card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card.alt .ico{background:var(--accent-soft)}
+
+/* ---------- guide steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.3rem 1.3rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:.9rem;right:1.1rem;font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  letter-spacing:-1px;
+}
+.step h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.45rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- filter + list ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;position:relative;flex:1;min-width:200px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem 1rem .55rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.search-box::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1.05rem}
+.content-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.post{
+  display:grid;grid-template-columns:132px 1fr;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bfd6cc}
+.post img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.post h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.35rem}
+.post p{font-size:.86rem;color:var(--ink-2);margin:0 0 .5rem}
+.tag{display:inline-block;font-size:.72rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;margin-right:.35rem}
+.post-meta{font-size:.76rem;color:var(--ink-3);display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+.post-actions{display:flex;gap:.6rem;margin-top:.55rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:.22rem .7rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#eabf9c;color:#a95d1f}
+.icon-btn.saved{background:var(--brand-soft);border-color:#b9d3c7;color:var(--brand-deep)}
+.icon-btn:active{transform:scale(.95)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 0;font-size:.95rem}
+
+/* ---------- data strip ---------- */
+.strip{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf3ef;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.strip b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;line-height:1.2}
+.strip span{font-size:.84rem;color:#c4dcd2}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:50rem;margin-inline:auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  cursor:pointer;font-family:inherit;text-align:left;
+}
+.faq-btn:hover,.faq-btn:focus-visible{background:var(--brand-soft)}
+.faq-btn i{transition:transform .25s;font-style:normal;color:var(--accent);font-size:1.15rem;flex-shrink:0}
+.faq-btn[aria-expanded="true"] i{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-panel p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- note / cta ---------- */
+.note{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.note-item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm)}
+.note-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.4rem}
+.note-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- footer ---------- */
+.site-footer{background:#22322d;color:#c9d8d2;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.9rem;letter-spacing:1px}
+.site-footer p{font-size:.88rem;color:#a9bdb6;margin:0 0 .6rem}
+.site-footer ul li{margin-bottom:.5rem}
+.site-footer a{color:#c9d8d2;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#f0b98d}
+.footer-logo{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+.copyright{border-top:1px solid #34463f;margin-top:2rem;padding-top:1.2rem;font-size:.78rem;color:#8ea69e;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- toast / back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus-visible{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .note{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem}
+  .nav a{padding:.7rem .9rem}
+  .menu-toggle{display:flex;margin-left:auto}
+  .header-cta{margin-left:0;order:2}
+  .header-inner{gap:.7rem}
+  .grid-3,.content-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .post{grid-template-columns:104px 1fr}
+  .strip{grid-template-columns:1fr 1fr;gap:1rem}
+  .search-box{margin-left:0;max-width:none;width:100%}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-float{position:static;margin-top:.9rem;max-width:none}
+  .post{grid-template-columns:1fr}
+  .post img{aspect-ratio:16/9}
+  .strip{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"蘑菇mogu3",
+      "alternateName":"蘑菇mogu3官网入口",
+      "url":"https://www.mogu3.example.com/",
+      "description":"蘑菇mogu3官网入口，面向年轻创作者的轻社交内容社区，提供图文灵感与兴趣圈子。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"蘑菇mogu3",
+      "slogan":"让每个灵感都找到同类",
+      "description":"蘑菇mogu3是轻社交创作社区品牌，围绕图文表达、兴趣圈子和创作工具构建内容生态。",
+      "foundingDate":"2021-06-18",
+      "url":"https://www.mogu3.example.com/"
+    },
+    {
+      "@type":"Organization",
+      "name":"蘑菇mogu3 内容社区",
+      "url":"https://www.mogu3.example.com/",
+      "areaServed":"CN",
+      "contactPoint":{"@type":"ContactPoint","contactType":"用户支持","email":"support@mogu3.example.com"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"蘑菇mogu3官网入口在哪里进入最稳妥？","acceptedAnswer":{"@type":"Answer","text":"建议通过本页顶部或页面底部的官方入口按块进入，并核对地址栏域名信息，避免使用来源不明的跳转链接。"}},
+        {"@type":"Question","name":"蘑菇mogu3是否需要付费才能使用？","acceptedAnswer":{"@type":"Answer","text":"基础的浏览、发布与圈子互动功能可免费使用，部分创作增强工具与主题模板属于进阶权益。"}},
+        {"@type":"Question","name":"在蘑菇mogu3发布内容需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"请发布原创或已获授权的内容，保持标签与分类准确，并遵守社区公约中关于版权与友善交流的说明。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蘑菇mogu3 首页">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span>蘑菇mogu3<small>轻社交创作社区</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于蘑菇</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#guide">入口指南</a></li>
+        <li><a href="#feed">灵感广场</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="header-cta" href="#entry">前往官网入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>官方入口已更新 · 2026 版</span>
+        <h1>蘑菇mogu3官网入口</h1>
+        <p class="hero-sub">蘑菇mogu3 是一个以图文灵感为起点、以兴趣圈子为纽带的轻社交创作社区。在这里，你可以记录日常观察、整理灵感合集、加入同好圈子，也可以把一次随手拍变成被许多人收藏的小作品。本页为品牌官方入口导航，帮助你更快找到正确的进入方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">立即进入官网</a>
+          <a class="btn btn-ghost" href="#guide">查看入口指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>26万+</b><span>活跃创作者</span></div>
+          <div><b>1.8万</b><span>兴趣圈子</span></div>
+          <div><b>120万</b><span>灵感图文合集</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="年轻创作者在自然光下整理图文灵感，准备发布到蘑菇mogu3社区" width="900" height="675" loading="eager">
+        <div class="hero-float">
+          <span class="pulse" aria-hidden="true"></span>
+          <span><strong>今日热点</strong> ·「秋日散步路线」圈子新增 320 条图文</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">What is Mogu3</span>
+        <h2>关于蘑菇mogu3：一个慢慢生长的创作社区</h2>
+        <p>蘑菇mogu3 诞生于 2021 年，最初只是一群摄影爱好者共享图文笔记的小站。几年下来，它逐渐长成一个兼顾“表达”与“连接”的内容社区：你既可以把它当作私人灵感库，系统地整理生活片段；也可以把它当作公开客厅，在兴趣圈子里认识审美相近的人。</p>
+        <p>我们相信，真正让人愿意留下来的内容，往往不是最热闹的，而是最真诚的。因此蘑菇mogu3 在产品设计上更强调节奏感——不追求信息流无限滚动，而是鼓励你为每一篇图文写上标题、选好封面、归入合适的圈子。官网入口承载的不只是登录功能，更是这个社区气质的起点。</p>
+        <ul class="feature-list">
+          <li>以图文为核心载体，支持多图排布、长文说明与标签归档</li>
+          <li>兴趣圈子按审美与方法划分，减少无效信息干扰</li>
+          <li>灵感合集可公开可私密，随时沉淀自己的创作脉络</li>
+          <li>创作数据简明可视，帮助你判断哪些主题更值得继续</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1499750310159-5b1e7b6d2b6f?auto=format&fit=crop&w=900&q=70" alt="蘑菇mogu3 社区创作者的工作桌面，摊开的笔记本与相机呈现图文创作过程" width="900" height="620" loading="lazy">
+    </div>
+  </section>
+
+  <section id="features" style="background:linear-gradient(180deg,#f7faf8,#eef6f2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Core Features</span>
+        <h2>蘑菇mogu3 的四类核心能力</h2>
+        <p>从记录、整理到分享与反馈，蘑菇mogu3 把一次完整的创作闭环拆成了几个容易上手的环节。对于刚接触社区的新用户，建议先体验前两项，再逐步尝试圈子互动与数据复盘。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>图文创作台</h3>
+          <p>提供多图排版、封面裁剪与长文编辑器，支持草稿自动保存。你可以先在创作台写下标题与正文，再挑选最合适的一张作为封面，让发布过程更有仪式感。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>兴趣圈子</h3>
+          <p>圈子按主题聚合内容，例如城市漫步、器物收藏、手作记录、阅读笔记等。加入圈子后可定向浏览精选图文，也能把自己的作品投向更懂它的读者。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>灵感合集</h3>
+          <p>把零散的图文收进同一个合集，形成可追溯的创作档案。合集支持排序与简介，适合用作阶段性总结，也方便分享给朋友作为参考清单。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">↗</div>
+          <h3>数据与反馈</h3>
+          <p>每条内容都有阅读、收藏与互动数据，帮助创作者判断哪些表达更有共鸣。数据面板保持克制，只呈现真正影响决策的指标，不制造焦虑。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>主题模板</h3>
+          <p>内置多套封面与正文样式模板，覆盖旅行、探店、读书、好物等常见场景。模板可一键套用并自由调整，让初次发布也能保持整洁的视觉风格。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>关注与动态</h3>
+          <p>关注感兴趣的创作者后，可在动态页集中查看更新。系统会按时间顺序而非热度打乱顺序，尽量让每一次更新都被温柔地看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Entry Guide</span>
+        <h2>蘑菇mogu3官网入口使用指南</h2>
+        <p>不少新朋友会在搜索时遇到各类转载页面，为了方便辨识，我们把从入口进入到开始创作的标准流程整理成四个步骤。整个过程不需要额外下载安装包，浏览器即可完成。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>核对官方入口</h3>
+          <p>从本页的入口按钮进入，并确认地址栏域名与页面底部备案信息一致，避免误入仿冒页面。</p>
+        </article>
+        <article class="step">
+          <h3>注册或登录</h3>
+          <p>支持手机号与常用第三方账号登录，首次登录会引导你选择三个兴趣方向，用于初步推荐圈子。</p>
+        </article>
+        <article class="step">
+          <h3>完善创作名片</h3>
+          <p>设置昵称、头像与一句签名，说明你擅长或喜欢记录的内容类型，让同好更容易找到你。</p>
+        </article>
+        <article class="step">
+          <h3>发布第一篇图文</h3>
+          <p>从灵感合集或随机素材开始，写一个具体标题，选好封面并归入圈子，点击发布即完成首秀。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" style="background:linear-gradient(180deg,#eef6f2,#f7faf8)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Inspiration Feed</span>
+        <h2>灵感广场：正在被收藏的图文</h2>
+        <p>下面这些内容来自蘑菇mogu3 社区的真实主题方向，你可以按标签筛选，也可以直接搜索标题或描述关键词。喜欢的内容点一下收藏，稍后可从个人主页的合集中找回。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-tag="手作" aria-pressed="false">手作</button>
+        <button class="chip" data-tag="阅读" aria-pressed="false">阅读</button>
+        <button class="chip" data-tag="器物" aria-pressed="false">器物</button>
+        <div class="search-box">
+          <input type="search" id="feedSearch" placeholder="搜索标题或描述…" aria-label="搜索灵感图文">
+        </div>
+      </div>
+      <div class="content-list" id="contentList">
+        <article class="post" data-tag="城市" data-text="城市 散步 黄昏 路线 街区 观察">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=60" alt="黄昏时分的城市街区，适合记录蘑菇mogu3城市散步类图文" width="400" height="400" loading="lazy">
+          <div>
+            <h3>把下班路走成一条散步路线</h3>
+            <p>记录三个街角的树影变化，附带一份 20 分钟慢行建议。</p>
+            <div><span class="tag">城市</span><span class="tag">散步</span></div>
+            <div class="post-meta"><span>@拾光阿青</span><span>收藏 1,204</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">86</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="手作" data-text="手作 陶土 器物 慢工 工坊 记录">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=400&q=60" alt="手作陶土器物摆放在木桌上，蘑菇mogu3手作圈子图文封面" width="400" height="400" loading="lazy">
+          <div>
+            <h3>第一次拉坯留下的三只小碗</h3>
+            <p>从揉泥到上釉的完整记录，附新手最容易忽略的两个细节。</p>
+            <div><span class="tag">手作</span><span class="tag">陶土</span></div>
+            <div class="post-meta"><span>@慢工小满</span><span>收藏 968</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">64</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="阅读" data-text="阅读 笔记 读书 书单 摘录 方法">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=60" alt="翻开的书本与阅读笔记，蘑菇mogu3阅读圈子的图文配图" width="400" height="400" loading="lazy">
+          <div>
+            <h3>用三个问题读完一本书</h3>
+            <p>把阅读笔记拆成提问、摘录与复述三栏，减少读完就忘。</p>
+            <div><span class="tag">阅读</span><span class="tag">笔记</span></div>
+            <div class="post-meta"><span>@页边余白</span><span>收藏 1,530</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">112</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="器物" data-text="器物 收纳 木器 日常 整理 桌面">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=400&q=60" alt="桌面上的木器与收纳物件，蘑菇mogu3器物圈子的日常图文" width="400" height="400" loading="lazy">
+          <div>
+            <h3>桌面收纳的一次减法实验</h3>
+            <p>把常用器物缩到七件，观察两周后留下的使用痕迹。</p>
+            <div><span class="tag">器物</span><span class="tag">收纳</span></div>
+            <div class="post-meta"><span>@木色笔记</span><span>收藏 742</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">47</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="城市" data-text="城市 清晨 菜市场 声音 观察 生活">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=400&q=60" alt="清晨菜市场的新鲜蔬果摊位，蘑菇mogu3城市观察图文封面" width="400" height="400" loading="lazy">
+          <div>
+            <h3>菜市场里的五分钟声音采集</h3>
+            <p>用文字还原一段早市声音，尝试把听觉写成可读的节奏。</p>
+            <div><span class="tag">城市</span><span class="tag">观察</span></div>
+            <div class="post-meta"><span>@早班阿岚</span><span>收藏 613</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">39</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="手作" data-text="手作 布艺 缝纫 改造 旧衣 生活">
+          <img src="https://images.unsplash.com/photo-1520006403909-838d6b92c22e?auto=format&fit=crop&w=400&q=60" alt="缝纫机与布料，蘑菇mogu3手作布艺改造图文配图" width="400" height="400" loading="lazy">
+          <div>
+            <h3>旧衬衫改成两只收纳袋</h3>
+            <p>不需要纸样的简易改造，附尺寸标注与走线注意点。</p>
+            <div><span class="tag">手作</span><span class="tag">布艺</span></div>
+            <div class="post-meta"><span>@线头小站</span><span>收藏 887</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-num">58</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>暂时没有匹配的图文，换个关键词或标签试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="strip">
+        <div><b>4.9 / 5</b><span>社区满意度评分</span></div>
+        <div><b>38 分钟</b><span>人均单次停留时长</span></div>
+        <div><b>92%</b><span>图文获得过收藏反馈</span></div>
+        <div><b>7 天</b><span>新用户创作留存周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Creator Stories</span>
+        <h2>创作者在蘑菇mogu3 留下的三条经验</h2>
+        <p>我们整理了社区里被反复提及的创作心得，这些经验不依赖流量技巧，更接近长期写作与拍摄的日常方法。</p>
+      </div>
+      <div class="note">
+        <article class="note-item">
+          <h3>先写标题，再拍照片</h3>
+          <p>很多图文之所以散，是因为先有素材再想表达。先定一个具体标题，再围绕它去补画面，内容会更集中，读者也更容易理解你想说什么。</p>
+        </article>
+        <article class="note-item">
+          <h3>给合集留一个结尾</h3>
+          <p>合集不是文件夹。每隔一段时间回看，补一段总结说明这段时间的变化，合集就从素材堆变成了有脉络的作品集，也更容易被圈子推荐。</p>
+        </article>
+        <article class="note-item">
+          <h3>回应比点赞更重要</h3>
+          <p>在蘑菇mogu3，一条认真的评论往往能带来更持久的连接。遇到同好提问时，尽量给出具体建议，社区的氛围就是由这些细小的回应累积起来的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" style="background:linear-gradient(180deg,#f7faf8,#eef6f2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Official Entry</span>
+        <h2>从官方入口开始你的蘑菇mogu3 之旅</h2>
+        <p>点击下方按钮前往品牌官方网站，注册后即可浏览公开圈子、创建个人灵感合集并发布第一篇图文。若在进入过程中遇到页面异常，建议先清理浏览器缓存或更换网络环境再试。</p>
+      </div>
+      <div class="split" style="align-items:start">
+        <div>
+          <p>蘑菇mogu3 官网入口同时提供移动端适配页面，手机浏览器访问同样可以完成注册、发布与圈子互动。为保障账号安全，请不要在非官方页面输入验证码，也不要向他人透露登录凭证。</p>
+          <p>对于创作者关心的版权问题，官网入口页设有社区公约与内容规范说明，发布前花几分钟阅读，可以帮助你减少后续的修改成本。平台鼓励原创记录，也支持合理引用与明确标注来源。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#top" id="entryBtn">进入蘑菇mogu3官网</a>
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="使用笔记本电脑访问蘑菇mogu3官网入口并浏览图文创作社区" width="900" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>蘑菇mogu3官网入口常见问题</h2>
+        <p style="margin-inline:auto">关于进入方式、账号使用与内容发布的集中解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">蘑菇mogu3官网入口在哪里进入最稳妥？<i aria-hidden="true">+</i></button></h3>
+          <div class="faq-panel"><p>建议通过本页顶部或页面底部的官方入口按钮进入，并在打开后核对地址栏域名与页面底部信息是否一致。尽量避免使用来源不明的第三方跳转链接，也不要在非官方页面填写账号验证码。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">使用蘑菇mogu3 需要付费吗？<i aria-hidden="true">+</i></button></h3>
+          <div class="faq-panel"><p>基础的浏览、发布与圈子互动功能可以免费使用。部分创作增强工具、主题模板与进阶数据视图属于可选权益，你可以先体验免费功能，再根据创作频率决定是否解锁。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">发布图文时需要注意哪些规范？<i aria-hidden="true">+</i></button></h3>
+          <div class="faq-panel"><p>请发布原创或已取得授权的内容，封面与正文保持主题一致，标签与所属圈子尽量准确。引用他人作品时请明确标注来源，并遵守社区公约中关于版权与友善交流的条款。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">手机上可以使用蘑菇mogu3 吗？<i aria-hidden="true">+</i></button></h3>
+          <div class="faq-panel"><p>可以。官网入口页面已做移动端适配，手机浏览器访问即可完成注册、编辑与发布。发布多图内容时建议在稳定网络下操作，以免上传中断导致草稿未及时同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">忘记密码或账号异常怎么办？<i aria-hidden="true">+</i></button></h3>
+          <div class="faq-panel"><p>在登录页使用“找回密码”功能按提示验证身份即可重置。若怀疑账号存在异常登录，请及时修改密码并检查已授权设备，同时通过官网入口页面公布的支持邮箱联系人工协助。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-dot" aria-hidden="true"></span>蘑菇mogu3</div>
+        <p>轻社交创作社区与灵感内容平台。让每个灵感都找到同类，让每次记录都有回响。</p>
+        <p>官方入口 · 内容规范 · 创作支持</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于蘑菇</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#feed">灵感广场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与规范</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#entry">官方入口</a></li>
+          <li><a href="#stories">创作者经验</a></li>
+          <li><a href="#stats">社区数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <p>支持邮箱：support@mogu3.example.com</p>
+        <p>服务时间：工作日 10:00 - 18:00</p>
+        <p>内容反馈建议通过站内帮助中心提交。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 蘑菇mogu3 内容社区 · 保留所有权利</span>
+      <span>本页面为品牌官方网站入口导航说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#contentList .post'));
+  var searchInput = document.getElementById('feedSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tagOk = activeTag === 'all' || p.getAttribute('data-tag') === activeTag;
+      var text = (p.getAttribute('data-text') || '') + ' ' + p.textContent.toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 / 收藏 */
+  posts.forEach(function(p){
+    var likeBtn = p.querySelector('.like-btn');
+    var numEl = p.querySelector('.like-num');
+    if(likeBtn && numEl){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        numEl.textContent = liked ? n + 1 : Math.max(n - 1, 0);
+        likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      });
+    }
+    var saveBtn = p.querySelector('.save-btn');
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入你的灵感合集' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.closest('.faq-item').querySelector('.faq-panel');
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可分享给同好'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 入口按钮反馈 */
+  var entryBtn = document.getElementById('entryBtn');
+  if(entryBtn){
+    entryBtn.addEventListener('click', function(){
+      showToast('正在前往蘑菇mogu3官网入口');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
